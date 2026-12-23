@@ -27,7 +27,7 @@
 //! ADR-0018 wants). Both dispatchers hold every expert, so nothing renorms and
 //! the number is pure quantization quality, not dropout.
 //!
-//! CI never downloads a model (CLAUDE.md): the deterministic arm runs on the
+//! CI never downloads a model (AGENTS.md): the deterministic arm runs on the
 //! synthetic fixture; the real Qwen3-30B-A3B Δppl is gated behind
 //! `KENNY_MODEL_DIR` (BENCH.md "M4 — perplexity canary").
 
