@@ -57,7 +57,7 @@ for ((i = 1; i <= n; i++)); do
 done
 
 # Every ADR-NNNN mention anywhere in the docs must resolve to a real file.
-refs=$(grep -rhoE 'ADR-[0-9]{4}' docs CLAUDE.md README.md 2>/dev/null | sort -u || true)
+refs=$(grep -rhoE 'ADR-[0-9]{4}' docs AGENTS.md README.md 2>/dev/null | sort -u || true)
 for r in $refs; do
   key="${r#ADR-}"
   [[ -n "${by_num[$key]:-}" ]] || fail "dangling reference ${r} (no docs/ADR/${key}-*.md)"

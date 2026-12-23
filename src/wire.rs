@@ -1054,7 +1054,7 @@ mod tests {
         // partial-fill count away on error, so `read_counted` must not
         // delegate to it wholesale — otherwise `wire_down` silently undercounts
         // on every fired timeout, contradicting "count bytes at the socket,
-        // not estimated" (CLAUDE.md) the moment a straggler shows up.
+        // not estimated" (AGENTS.md) the moment a straggler shows up.
         let listener = TcpListener::bind("127.0.0.1:0").unwrap();
         let addr = listener.local_addr().unwrap();
 

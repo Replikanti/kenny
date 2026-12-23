@@ -2,7 +2,7 @@
 # Agent-definition lint: every .claude/agents/*.md needs frontmatter with
 # name/description/tools/model/effort, and the name must match the filename.
 # Model tiers are deliberately NOT pinned here: kenny tiers per task and
-# recalibrates from real outcomes (see CLAUDE.md, Agents & skills).
+# recalibrates from real outcomes (see AGENTS.md, Agents & skills).
 set -euo pipefail
 cd "$(dirname "$0")/.."
 

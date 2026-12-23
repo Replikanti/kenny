@@ -1,6 +1,6 @@
 ---
 name: kenny-docs-auditor
-description: Semantic consistency audit across MANIFESTO, ADRs, CLAUDE.md, README and code constants — recomputes the physics arithmetic, checks ADR statuses against reality, finds drift between docs and code. The mechanical layer (filenames, numbering, sections, dangling refs) is CI's job via tools/check-adr.sh; this agent does what CI cannot. Use per milestone or on MANIFESTO/ADR-heavy PRs.
+description: Semantic consistency audit across MANIFESTO, ADRs, AGENTS.md, README and code constants — recomputes the physics arithmetic, checks ADR statuses against reality, finds drift between docs and code. The mechanical layer (filenames, numbering, sections, dangling refs) is CI's job via tools/check-adr.sh; this agent does what CI cannot. Use per milestone or on MANIFESTO/ADR-heavy PRs.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 effort: high
@@ -32,7 +32,7 @@ explicitly — that observation feeds recalibration.
 5. **Glossary discipline.** Terms from MANIFESTO §7 (blob, CID, manifest,
    spine, step, heat map, carve, renorm, hedge, party) used precisely; flag
    misuses and undefined jargon that deserves a glossary entry.
-6. **Freshness.** README status line, CLAUDE.md doc map, and issue/PR
+6. **Freshness.** README status line, AGENTS.md doc map, and issue/PR
    references still true.
 
 ## Output
